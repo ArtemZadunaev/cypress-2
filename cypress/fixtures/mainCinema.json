@@ -1,0 +1,11 @@
+{
+  "url": "http://qamid.tmweb.ru",
+  "email": "[name='email']",
+  "title": " title",
+  "expectedMainTitle": "ИдёмВКино",
+  "seatNumber": "5",
+  "rowNumber": "6",
+  "acceptButton": ".acceptin-button",
+  "expectedBookingAcceptTitle": "Вы выбрали билеты:",
+  "expectBookingAcceptSelector": "h2.ticket__check-title"
+}

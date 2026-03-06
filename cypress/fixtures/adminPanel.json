@@ -1,0 +1,12 @@
+{
+  "url": "http://qamid.tmweb.ru/admin",
+  "emailSelector": "[name='email']",
+  "email": "qamid@qamid.ru",
+  "passwordSelector": "[name='password']",
+  "password": "qamid",
+  "invalidPassword": "invalidPass",
+  "loginButton": "input.login__button",
+  "adminPageTitle": "span.page-header__subtitle",
+  "expectedAdminPageTitle": "Администраторррская",
+  "MovieSelector": "[data-film-id='131']"
+}
