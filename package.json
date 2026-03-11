@@ -7,10 +7,16 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run --record --key ae32b106-ea82-4435-b2ac-f65fb3a00fc4"
+    "test": "npx cypress run  --key ae32b106-ea82-4435-b2ac-f65fb3a00fc4",
+    "cy:Booking": "cypress run --group Spec1 --ci-build-id 15 --spec 'cypress/e2e/BookingCinema.cy.js' --record --key ae32b106-ea82-4435-b2ac-f65fb3a00fc4",
+    "cy:BookingFromAdmin": "cypress run --group Spec2 --ci-build-id 15 --spec 'cypress/e2e/BookingCinemaFromAdminPanel.cy.js' --record --key ae32b106-ea82-4435-b2ac-f65fb3a00fc4",
+    "cy:parallel": "concurrently \"npm run cy:Booking\" \"npm run cy:BookingFromAdmin\""
+
   },
   "dependencies": {
     "cypress": "^15.11.0"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
 }

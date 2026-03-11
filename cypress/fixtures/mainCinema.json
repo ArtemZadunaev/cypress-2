@@ -7,5 +7,6 @@
   "rowNumber": "6",
   "acceptButton": ".acceptin-button",
   "expectedBookingAcceptTitle": "Вы выбрали билеты:",
-  "expectBookingAcceptSelector": "h2.ticket__check-title"
+  "expectBookingAcceptSelector": "h2.ticket__check-title",
+  "tommorow" :"a:nth-child(2)"
 }
